@@ -1,0 +1,31 @@
+[
+    {
+        "name": "An",
+        "score": 8.5,
+        "age": 20
+    },
+    {
+        "name": "Binh",
+        "score": 9.0,
+        "age": 21
+    },
+    {
+        "name": "Chi",
+        "age": 19
+    },
+    {
+        "name": "Dung",
+        "score": "10",
+        "age": 20
+    },
+    {
+        "name": "Giang",
+        "score": true,
+        "age": 22
+    },
+    {
+        "name": "Hoa",
+        "score": 7.25,
+        "age": 20
+    }
+]
